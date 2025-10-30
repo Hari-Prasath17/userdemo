@@ -1,0 +1,10 @@
+package contol_statement;
+
+public class for_loop {
+	public static void main(String[] args) {
+		for (int i = 10; i <= 43; i++) {
+            System.out.println(i);
+        }
+	}
+
+}
